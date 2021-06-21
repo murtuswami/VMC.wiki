@@ -8,7 +8,7 @@ Conceptually, what we are trying to do is encapsulated in the following diagram:
 
 * **6 Thrusters** - which are used to control the attitude and depth of the BlueROV.
 * **6 ESC (Embedded Speed Controllers)** -  which are used to control thrusters. 
-* **PixHawk controller** -  which contains the microcontroller, sensors and software to control the BlueROV. The PixHawk controller is actually a standard drone controller which runes the ArduSub (open source UROV) software. The PixHawk is crucial to keeping the UROV stable during operation.
+* **PixHawk controller** -  which contains the microcontroller, sensors and software to control the BlueROV. The PixHawk controller is actually a standard drone controller which runs the ArduSub (open source UROV) software. The PixHawk is crucial to keeping the UROV stable during operation.
 * **BlueROV Camera** - The BlueROV camera are the eyes of the drone. It is controller directly by a RaspBerry Pi.
 * **Raspberry Pi** - Is the other "brain" for the UROV. It is primarily used to control the communication with the surface, control the camera and communicates with the PixHawk through a software protocol called the MavLink protocol.
 * **Falcon Tether Interface** -  This interface connects the BlueROV with the surface through a tether (which is a neutrally buoyant ethernet cable). This connects to the surface computer through an FTXI box, which then connects to the PC on the surface. Note, the FTXI is connected to the PC via USB.
