@@ -2,3 +2,5 @@ Welcome to the VMC wiki! This wiki outlines the goals, hardware and software arc
 
 Conceptually, what we are trying to do is encapsulated in the following diagram:
 
+![](https://github.com/hari-ramachandran/VMC/blob/main/docs/images/VMC%20-%20System%20Diagram.png)
+
