@@ -6,7 +6,7 @@ Conceptually, what we are trying to do is encapsulated in the following diagram:
 
 **Narrative** - The diagram above outlines the basic hardware configuration of the Virtual Marine Classroom. The BlueROV comprises the following hardware systems:
 
-* **6 Thrusters** - which are used to control the attitude and depth of the BlueROV.
+* **6 Thrusters** - which are used to control the attitude and motion of the BlueROV.
 * **6 ESC (Embedded Speed Controllers)** -  which are used to control thrusters. 
 * **PixHawk controller** -  which contains the microcontroller, sensors and software to control the BlueROV. The PixHawk controller is actually a standard drone controller which runs the ArduSub (open source UROV) software. The PixHawk is crucial to keeping the UROV stable during operation.
 * **BlueROV Camera** - The BlueROV camera are the eyes of the drone. It is controller directly by a RaspBerry Pi.
