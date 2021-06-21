@@ -4,3 +4,12 @@ Conceptually, what we are trying to do is encapsulated in the following diagram:
 
 ![](https://github.com/hari-ramachandran/VMC/blob/main/docs/images/VMC%20-%20System%20Diagram.png)
 
+**Narrative** - The diagram above outlines the basic hardware configuration of the Virtual Marine Classroom. The BlueROV comprises the following hardware systems:
+
+* **6 Thrusters** - which are used to control the attitude and depth of the BlueROV.
+* **6 ESC (Embedded Speed Controllers)** -  which are used to control thrusters. 
+* **PixHawk controller** -  which contains the microcontroller, sensors and software to control the BlueROV. The PixHawk controller is actually a standard drone controller which runes the ArduSub (open source UROV) software. The PixHawk is crucial to keeping the UROV stable during operation.
+* **BlueROV Camera** - The BlueROV camera are the eyes of the drone. It is controller directly by a RaspBerry Pi.
+* **Raspberry Pi** - Is the other "brain" for the UROV. It is primarily used to control the communication with the surface, control the camera and communicates with the PixHawk through a software protocol called the MavLink protocol.
+* **Falcon Tether Interface** -  This interface connects the BlueROV with the surface through a tether (which is a neutrally buoyant ethernet cable). This connects to the surface computer through an FTXI box, which then connects to the PC on the surface. Note, the FTXI is connected to the PC via USB.
+**PC/4G Model** - Finally, the system is connected to a PC, running the ArduSub QgroundControl controller software, which allows the drone video stream to be viewed, and the drone to be controlled via a USB Logitech F310 gamepad. The PC forms the keyi nterface to the internet, via a 4G modem. Video from the BlueRov is received by the ArudSub Qgroundcontrol system, then streamed via GStreamer (or other appropriate software) schemes to a web app hosted in the cloud. This webapp is what will be used by students to view the video stream as well as eventually, control the UROV from their classroom.
