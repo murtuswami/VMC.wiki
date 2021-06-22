@@ -15,7 +15,7 @@ Conceptually, what we are trying to do is encapsulated in the following diagram:
 
 ![](https://github.com/hari-ramachandran/VMC/blob/main/docs/images/VMC%20-%20System%20Diagram.png)
 
-**Narrative** - The diagram above outlines the basic hardware configuration of the Virtual Marine Classroom. The BlueROV comprises the following hardware systems:
+_**System Narrative**_ - The diagram above outlines the basic hardware configuration of the Virtual Marine Classroom. The BlueROV comprises the following hardware systems:
 
 * **6 Thrusters** - which are used to control the attitude and motion of the BlueROV.
 * **6 ESC (Embedded Speed Controllers)** -  which are used to control thrusters. 
