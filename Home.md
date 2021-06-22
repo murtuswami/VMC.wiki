@@ -1,11 +1,9 @@
-Virtual Marine Classroom or VMC for short
+Virtual Marine Classroom (VMC)
 ---
 
 
-
-
 ---
-**Project Brief** - The objective of the VMC project is to create  
+**Project Brief** - The objective of the VMC project is to create a cloud based platform to remotely control and view video streams from Under Water ROVs. The primary outcome is to extend the underwater ROV experience to classrooms, allowing educators and students to safely control an underwater ROV in a classroom or research setting. It is hoped that this platform will allow students access to experience the marine world, observe it, interact with it, study it and build a better understanding of the marine environment. The system is being designed to be open source, so anyone with the right software and hardware configuration can connect their underwater ROV to this platform and enable anyone from anywhere in the world, access to marine environments.
 
 ---
 **Background Statement** -  
