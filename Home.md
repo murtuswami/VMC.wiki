@@ -7,6 +7,10 @@ _**Project Brief**_ - The objective of the VMC project is to create a cloud base
 
 _**Wiki Objectives**_ - Welcome to the VMC wiki! This wiki outlines the goals, hardware and software architecture of the Virtual Marine Classroom, or VMC for short. VMC will enable students to remotely control an underwater ROV (UROV). We have chosen the open source [BlueROV](https://bluerobotics.com/)  platform.  You can access their github by clicking on this [link](https://github.com/bluerobotics).  
 
+System Diagram
+---
+
+
 Conceptually, what we are trying to do is encapsulated in the following diagram:
 
 ![](https://github.com/hari-ramachandran/VMC/blob/main/docs/images/VMC%20-%20System%20Diagram.png)
