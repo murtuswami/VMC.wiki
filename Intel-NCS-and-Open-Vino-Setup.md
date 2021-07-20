@@ -1,0 +1,1 @@
+Setup Intel NCS
